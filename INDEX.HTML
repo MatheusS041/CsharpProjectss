@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title> site teste </title>
+        <meta name="description" content="Um teste para criar um site.">
+          <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <header>
+            <h1>Site para teste de criação </h1>
+            <p>Testando conhecimentos em Html na Programção.</p></header>
+        <main>
+                <section>
+                <h2>Sobre o site</h2>
+                            <p>Este site esta sendo desenvolvido para testar conhecimentos em <strong>Html</strong> na Programção, como <em>liguagens de programação</em>, conceitos basicos e mais.</p>
+                            <p>O site ainda esta em desenvolvimento, mais logo estara completo.<br>Bora lá!</p>
+                            <p>Você podera encontra alguns acornimos como <abbr title="HyperText Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>, que são comunente usado em questões relacionadas ao desenvolvimento web.<br>Obrigado por visitar o site!</p>
+                </section>
+                <!--pergunta 1: Multiplas escolhas-->
+                <section>
+                    <h2>Pergunta 1: Qual linguagem é usada para estruturar páginas web?</h2>
+                    <form>
+                        <input type="radio" value="Python" id="p1a" name="pergunta1" >
+                        <label for="p1a">Python</label><br>
+                        <input type="radio" value="Html" id="p1b" name="pergunta1" >
+                        <label for="p1b">Html</label><br>
+                        <input type="radio" value="JavaScript" id="p1c" name="pergunta1" >
+                        <label for="p1c">JavaScript</label><br>
+                        <input type="radio" value="Css" id="p1d" name="pergunta1" >
+                        <label for="p1d">Css</label><br>
+                    </form>
+                </section>
+                <!--pergunta 2: Texto-->        
+                <section> 
+                <h2>Pergunta 2: Na URL https://www.google.com o trecho "www.google.com" é o ______ </h2>
+                        <form>
+                            <input type="text" id="p2"name="pergunta2" placeholder="Digite a sua pergunta..." >
+                        </form>
+                </section>
+                <!--pergunta 3: Senha-->
+                <section>
+                <h2>Pergunta 3: Escreva um exemplo de senha forte </h2>
+                    <form>
+                        <input type="password" id="p3" name="pergunta3" placeholder="Digite a sua senha..." >
+                    </form>
+                </section>
+                 <!--pergunta 4: data-->
+                 <section>
+                 <h2>Pergunta 4: Em que ano HTML lançou sua primeira versão?</h2>
+                    <form>
+                        <input type="date" id="p4" name="pergunta4">
+                    </form>
+                </section>
+                <!--Pergunta 5: seleção multipla-->  
+                <section>
+                <h2>Pergunta 5: Quais dessas técnologias são consideradas linguagens de programação?</h2>
+                    <form>
+                        <input type="checkbox" value="Html" id="p5a" name="pergunta5" >
+                        <label for="p5a">Html</label><br>
+                        <input type="checkbox" value="Css" id="p5b" name="pergunta5" >
+                        <label for="p5b">Css</label><br>
+                        <input type="checkbox" value="JavaScript" id="p5c" name="pergunta5" >
+                        <label for="p5c">JavaScript</label><br>
+                        <input type="checkbox" value="XML" id="p5d" name="pergunta5" >
+                        <label for="p5d">XML</label><br>
+                    </form>
+                </section>
+                <!--Pergunta 6: upload de arquivo-->  
+                <section>
+                <h2>Pergunta 6: Faça o upload de um arquivo contendo HTML </h2>
+                    <form>
+                        <input type="file" id="p6" name="pergunta6">
+                    </form>
+                </section>
+                <!--Pergunta 7: menu suspenso-->  
+                <section>
+                <h2>Pergunta 7:Selecione o atributo so input que define o seu tipo:</h2>
+                    <form>
+                        <select id="p7" name="pergunta7">
+                            <option value="id">id</option>
+                            <option value="type">type</option>
+                            <option value="placeholder">placeholder</option>
+                            <option value="value">value</option>
+                            <option value="class">class</option>
+                        </select>
+                    </form>
+                </section>
+                <!--Pergunta 8: imagem -->
+                <section>
+                    <h2>Pergunta 8: Qual linguagem de programação é representada pelo logotipo abaixo? </h2>
+                    <figure>
+                    <img src="OIP.webp " alt="Logotipo de uma linguagem de programação"><br>
+                    <figcaption>Figura 1: Logotipo de uma linguagem de programação</figcaption>
+                    </figure>
+                    <input type="text" id="p8" name="pergunta8" placeholder="Digite a sua resposta..." >
+                </section>
+                <!--Tabela de Pontuação-->
+                <section>
+                    <h2>Tabela de Pontuação</h2>
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Pontuação</th>
+                                <th>Avaliação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>0-2</td>
+                            <td>Não desista! Cada tentativa é uma oportunidade de aprender.</td>
+                        </tr>
+                        <tr>
+                            <td>3-4</td>
+                            <td>Você precisa melhorar. Que tal continuar tentando e estudar um pouco mais sobre programação.</td>
+                        </tr>
+                        <tr>
+                            <td>5-6</td>
+                            <td>Bom trabalho! Você está no caminho certo.</td>
+                        </tr>
+                        <tr>
+                            <td>7-8</td>
+                            <td>Excelente! Você domina os conceitos básicos de programação.</td>
+                        </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2">Boa sorte na próxima! Continue praticando para aprimorar ainda mais suas habilidades!</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </section>
+                <!--Listas de Respostas-->
+                <section>
+                    <h2>Verifique suas respostas!</h2>
+                    <details>
+                        <summary>Clique aqui para ver as respostas corretas</summary>
+                    <ol>
+                        <li>Html</li>
+                        <li>Domínio</li>
+                        <li>Exemplo de senha forte: P@ssw0rd!23</li>
+                        <li>1991</li>
+                        <li>JavaScript</li>
+                        <li>(Arquivo HTML enviado)</li>
+                        <li>type</li>
+                        <li>JavaScript</li>
+                    </ol>
+                </details>
+                </section>
+                <!--Formulário de Feedback-->
+                <section>
+                    <h2>Nos dê o seu feedback!</h2>
+                    <form>
+                        <fieldset>
+                        <label for="nome">Nome:</label><br>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome"><br>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email" placeholder="Digite seu email"><br>
+                        <label for="comentarios">Comentários:</label><br>
+                        <textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Deixe seus comentários aqui...">
+                        </textarea><br>
+                        <button onclick="alert('Obrigado pelo seu feedback!')">Envie seu Feedback
+                            </button>
+                        <input type="submit" value="Enviar Feedback">
+                  </fieldset>
+                 </form>
+                </section>
+        </main>
+        <footer>
+            <p class="paragrafo-footer">&copy; 2026 Site de Teste. Todos os direitos reservados.</p>
+            <p class="paragrafo-footer">Para conhecer este site teste <a href="https://www.google.com" target="_blank">clique aqui</a></p>
+        </footer>
+    </body>
+</html>
